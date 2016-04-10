@@ -1,4 +1,4 @@
-# WebSite - lavori in corso
+# WebSite
 Documentazione per la costruzione di un WebSite, imparando.
 ## Tools
 Strumenti per lo sviluppo
