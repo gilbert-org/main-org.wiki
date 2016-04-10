@@ -5,7 +5,7 @@ In questo caso però l'obiettivo è quello di esplorare le possibilità del Web,
 La documentazione della costruzione del Site è presente nel Wiki di gilbert-org/main-org
 
 Strumento [GitHub](https://github.com/).
-Utente gilbert-di
-Creazione della organizzazione : gilbert-org
-Creazione del Repository : main-org
-Creazione del Wiki : Home
+* Utente gilbert-di
+* Creazione della organizzazione : gilbert-org
+* Creazione del Repository : main-org
+* Creazione del Wiki : Home
